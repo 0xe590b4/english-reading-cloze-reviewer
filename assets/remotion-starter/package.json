@@ -1,0 +1,17 @@
+{
+  "name": "lesson-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "英语讲解样片模板：左右分屏 + 逐句点亮",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Lesson out/lesson.mp4",
+    "still": "remotion still src/index.ts Lesson"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.549"
+  }
+}
