@@ -198,6 +198,23 @@ const Passage: React.FC<{
             {line.split(' ').map((w, i) => {
               const on =
                 isActive && i >= hl[0] && i <= hl[1] && f >= hlWindow[0] && f <= hlWindow[1];
+              // 坑 7：空格落在高亮区间里会被当成普通词上色，渲染成金色色块，像打码。
+              // 一律画成透明字 + 下划线，绝不给底色。
+              if (/^_+$/.test(w)) {
+                return (
+                  <span
+                    key={i}
+                    style={{
+                      color: 'transparent',
+                      borderBottom: `2px solid ${isActive ? C.gold : 'rgba(230,237,243,0.45)'}`,
+                      paddingBottom: 10,
+                      marginBottom: -10,
+                    }}
+                  >
+                    {w}
+                  </span>
+                );
+              }
               return (
                 <span
                   key={i}
@@ -469,7 +486,14 @@ const TeachScene: React.FC = () => {
         >
           PASSAGE
         </div>
-        <Passage lines={SCENE.lines} active={SCENE.active} hl={SCENE.hl} hlWindow={SCENE.hlWindow} />
+        {/* 坑 8：只有一两行的幕，33px 会把左栏空掉一半；短幕放大到 40。 */}
+        <Passage
+          lines={SCENE.lines}
+          active={SCENE.active}
+          hl={SCENE.hl}
+          hlWindow={SCENE.hlWindow}
+          size={SCENE.lines.length <= 2 ? 40 : 33}
+        />
         <div style={{marginTop: 'auto'}}>
           <div
             style={{
