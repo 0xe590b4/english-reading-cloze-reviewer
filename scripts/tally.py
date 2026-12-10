@@ -14,6 +14,7 @@ CSV 表头（顺序固定，题型可留空）:
 判定:     ✓ 对  ◐ 半对  ✗ 错  ？ 待定
 痕迹:     有效 | 形式化 | 跳步     （兼容旧值：完整＝有效）
 错因类型: 知识 | 习惯 | —（答对时填 —）
+动作(可选): 是 | 否 | 空   标记该题是否出现"示范动作"，用于算动作出现率
 
 只依赖标准库。
 """
@@ -27,7 +28,7 @@ from datetime import date as _date
 OK, HALF, BAD, UNSURE = "✓", "◐", "✗", "？"
 VALID, FORMAL, JUMP = "有效", "形式化", "跳步"
 LOG_HEADER = ["日期", "卷号", "范围", "口径", "题数", "得分", "含待定正确率",
-              "不含待定正确率", "有效", "形式化", "跳步", "A组正确率", "B组正确率", "备注"]
+              "不含待定正确率", "有效", "形式化", "跳步", "A组正确率", "B组正确率", "动作出现率", "备注"]
 
 
 def norm_trace(v):
@@ -47,6 +48,7 @@ def load(path):
         r["痕迹"] = norm_trace(r.get("痕迹"))
         r["判定"] = (r.get("判定") or "").strip()
         r["题型"] = (r.get("题型") or "").strip()
+        r["动作"] = (r.get("动作") or "").strip()
         if r["痕迹"] not in (VALID, FORMAL, JUMP, ""):
             sys.exit(f"第 {r['题号']} 题痕迹取值非法：{r['痕迹']}（有效 / 形式化 / 跳步）")
     return rows
@@ -93,6 +95,9 @@ def tally(rows, strict=False, with_part=False):
                     if score_of(r["判定"], strict) < 1.0
                     and r["错因类型"].strip() not in ("", "—"))
 
+    action_rows = [r for r in rows if r.get("动作") not in ("", None)]
+    action_hit = sum(1 for r in action_rows if r["动作"] == "是")
+
     parts = OrderedDict()
     if with_part:
         for r in rows:
@@ -109,6 +114,7 @@ def tally(rows, strict=False, with_part=False):
         "jumps": [r["题号"] for r in rows if r["痕迹"] == JUMP],
         "formals": [r["题号"] for r in rows if r["痕迹"] == FORMAL],
         "unsure": [r["题号"] for r in rows if r["判定"] == UNSURE],
+        "action_hit": action_hit, "action_n": len(action_rows),
     }
 
 
@@ -135,6 +141,9 @@ def render_text(s):
     for key, p in s["parts"].items():
         out.append(f"  · {key}  {p['right']}/{p['n']}  {pct(p['right'], p['n'])}")
     out.append("")
+    if s["action_n"]:
+        out.append(f"【动作出现率】{s['action_hit']}/{s['action_n']}  {pct(s['action_hit'], s['action_n'])}"
+                   "（示范动作在卷面出现的题数占比，和正确率分开看）")
     out.append("【错因】" + ("  ".join(f"{k} {v} 项" for k, v in s["cause"].items()) or "无失分"))
     if s["unsure"]:
         out.append(f"  待定题号 {'、'.join(s['unsure'])}：两个正确率都要写进报告")
@@ -154,6 +163,11 @@ def render_md(s):
         f"| A 组（痕迹有效） | {s['a'][1]} | {s['a'][0]} | {pct(*s['a'])} |",
         f"| B 组（形式化+跳步） | {s['b'][1]} | {s['b'][0]} | {pct(*s['b'])} |",
         "",
+    ]
+    if s["action_n"]:
+        lines.append(f"动作出现率：**{s['action_hit']}/{s['action_n']}**"
+                     f"（{pct(s['action_hit'], s['action_n'])}）——示范动作在卷面出现的占比，和正确率分开看。")
+    lines += [
         "过程合规："
         f"有效 {s['traces'].get(VALID, 0)}、形式化 {s['traces'].get(FORMAL, 0)}、"
         f"跳步 {s['traces'].get(JUMP, 0)}（共 {s['total']} 题）"
@@ -183,7 +197,7 @@ def append_log(path, s, test, calib, note):
             _date.today().isoformat(), test, "ALL", calib, s["total"],
             f"{s['got']:g}", pct(s["got"], s["total"]), pct(s["got_sure"], s["n_sure"]),
             s["traces"].get(VALID, 0), s["traces"].get(FORMAL, 0), s["traces"].get(JUMP, 0),
-            pct(*s["a"]), pct(*s["b"]), note,
+            pct(*s["a"]), pct(*s["b"]), pct(s["action_hit"], s["action_n"]), note,
         ])
     return path
 
