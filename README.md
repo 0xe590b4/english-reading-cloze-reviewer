@@ -1,121 +1,123 @@
-# 英语阅读·完形 过程批改
+# English Reading & Cloze · Process-Based Grading
 
-孩子英语阅读、完形老丢分，报班 400～600 一小时还不一定见效。**拍一张做过的卷子，拿到一份不只报分数、还告诉你分丢在哪一步、下一步该改什么的诊断。**
+**English** | [简体中文](README.zh-CN.md)
 
-> 作者自家初一孩子记录：从 Test 6 到 Test 7，全卷准确率冲到 29/30（96.7%）；Test 8 的阅读 + 完形 + 六选四 16 题全对。这是单个孩子的数据，不保证你家孩子同样结果——但它说明一件事：把"靠感觉"改成"每一步留痕"，分数会往上走。
+Kids keep bleeding points on English reading and cloze. Tutoring runs 400–600 RMB an hour and often still doesn't stick. This skill takes a different route: **photograph one finished test paper, and get back not just a score, but where the points were lost, what to teach next — plus a separate check on whether the kid actually learned the method or just learned to copy the marks.**
 
-这是一个装进 AI 助手（豆包等）里的 Skill。装好之后，直接发照片、说一句"批改这套"就行，不用另装 App、不用登录别的系统。
+> One record from the author's own 7th-grader: from Test 6 to Test 7, full-paper accuracy climbed to 29/30 (96.7%); on Test 8, reading + cloze + six-choose-four went 16 for 16. That's a single child's data, not a promise your kid will match it — but it shows one thing: once "going by feel" turns into "leaving a trace at every step," the score moves.
 
-## 你拍到什么，就拿到什么
+This is a Skill that runs inside an AI assistant (Doubao and similar). Once installed, just send a photo and say "grade this" — no separate app, no other account.
 
-拍一张做过的英语卷，你会收到这样一份报告（不是只有对错）：
+## What you send in, what you get back
 
-> **口径**：初一 · 星级训练 · 完形填空 | 标准答案：自解（5 确定 / 1 有争议）
-> **上期动作结算**：A1 做到，A2 只做一半，A3 没做。
+Send one finished English paper, and you get a report like this — not just right or wrong:
+
+> **Calibration**: Grade 7 · Star-Level Reading Training · Cloze | Answer key: solved by the assistant (5 confident / 1 disputed)
+> **Last action settlement**: A1 done, A2 half done, A3 not done.
 >
-> **硬核得分**：9/10（90%），丢 1 分。
-> **过程合规**：10 个空里 8 个写了预判词；第 5 空预判方向写反了——"画了但画错"，比不画更危险。
-> **错因**：知识点缺口 0，习惯缺口 1（不盲猜）。
-> **下一步**：A1 每个空先写词性再写方向，写完对一遍。
-> **处方**：病根是"完形不盲猜"→ 出《先盲猜后比对》示范片，做卷前练 10 分钟预判。
+> **Hard score**: 9/10 (90%), 1 point lost.
+> **Process compliance**: 8 of 10 blanks had a prediction word; blank 5 predicted the wrong direction — "marked, but marked wrong," which is worse than not marking at all.
+> **Cause**: 0 knowledge gaps, 1 habit gap (no blind guess).
+> **Next step**: A1 — write part of speech then direction above every blank, then check the direction holds.
+> **Prescription**: root cause is "doesn't blind-guess in cloze" → produce the *Guess First, Then Compare* demo video, and practice 10 minutes of prediction before the next paper.
 
-你拿到的不是一张分数单，是三件事连成的闭环：
+What you get isn't a score sheet. It's three things wired into a loop:
 
-**① 批改——分丢在哪一步。**
-严格核分不放水（拼写、单复数、时态、大小写、超词数，逐条卡），同时看卷面：孩子是真画了靶心词、写了原文锚点、做了排除，还是画给你看的。分数和过程分开报，你一眼看出"这道题是蒙对的还是做对的"。
+**① Grade — where the points were lost.**
+Strict scoring with no mercy (spelling, plurals, tense, capitalization, word-limit overruns — each one counts), while also reading the marks on the page: did the kid actually circle the question's key word, anchor the question number next to the source sentence, cross out options — or just draw to look busy? Score and process are reported separately, so you can see at a glance whether an answer was earned or guessed.
 
-**② 处方——下一步该讲什么。**
-先分清是"做题习惯问题"（不画锚点、不盲猜、不排除），还是"知识点没记住"（时态、词形、冠词）。前者直接生成一支讲解视频，后者开一张规则清单加专项练。一次只治一个病根。
+**② Prescribe — what to teach next.**
+It first splits the root cause in two: a *habit* problem (doesn't anchor, doesn't blind-guess, doesn't eliminate) or a *knowledge* problem (tense, word form, articles). The first produces a demo video; the second hands back a rule sheet plus a focused drill. One root cause at a time.
 
-**③ 验证——真会了还是只会照抄。**
-下套卷子它不只看分数，还会给你两个判断：这周按方法做的题占几成；再不定时抽一道同类新题、不提示方法，看孩子还会不会。分数能靠刷题顶上去，方法有没有长进脑子，裸考骗不了。
+**③ Verify — really learned, or just copying.**
+On the next paper it doesn't just look at the score. It gives two reads: what share of questions were done by method this week, and — every two or three papers, unannounced — one fresh question of the same type with no method hints, to see if the kid can still do it. Scores can be pushed up by grinding; whether the method got into the head, a cold test can't fake.
 
-## 为什么它跟搜题软件、补习班不一样
+## How it differs from answer apps and tutoring
 
-- 搜题软件讲的是"这道题为什么选 C"，它多走一步：告诉孩子"下一套怎么入手"，还查你有没有真按方法做。
-- 补习班一小时 400～600，讲完孩子回家换一篇还是凭感觉蒙。它每次逐字逐句盯痕迹，一次投入、反复用，省下的是补习费。
-- 它治的是习惯，不是单题。核心交付不是答案，是"下一套你会按步骤做"。
+- An answer app explains "why C." This goes one step further: it tells the kid *how to start the next one*, and checks whether you actually followed the method.
+- Tutoring is 400–600 an hour, and the kid goes home to a new passage still guessing. This watches every mark, line by line, each time — one setup, reused for free, and what it saves is the tutoring bill.
+- It fixes a habit, not a single question. The core deliverable isn't the answer; it's "next paper, you'll work through it step by step."
 
-## 讲解视频长什么样（选做）
+## What the demo video looks like (optional)
 
-习惯问题开了处方，它还能直接出一支分屏讲解视频——左边原文、右边题干，讲到哪句哪句亮，其余压暗，选项逐个划掉标错因。
+When a habit issue triggers a prescription, it can also produce a split-screen lesson: passage on the left, questions on the right, the line being discussed lights up while the rest dims, options get crossed out one by one with the reason labeled.
 
-![讲解视频示例：左边原文、右边题干，讲到哪句哪句亮](demo/preview.gif)
+![Demo: passage on the left, questions on the right, the current line lights up](demo/preview.gif)
 
-*上图为模板输出（24 秒 / 1080p）。完整视频见 [`demo/preview.mp4`](demo/preview.mp4)，自己渲染见 [`assets/remotion-starter/`](assets/remotion-starter/)。视频是"处方"的产物，不是批改的前置条件——只批改、不出片，也够用。*
+*Template output above (24s / 1080p). Full video: [`demo/preview.mp4`](demo/preview.mp4). Render it yourself: [`assets/remotion-starter/`](assets/remotion-starter/). The video is a product of the prescription, not a prerequisite for grading — grading alone is already useful.*
 
-## 快速开始（3 步）
+## Quick start (3 steps)
 
-1. 把这个 Skill 装进你的 AI 助手（豆包等），或直接用已经装好的环境。
-2. 拍孩子做过的英语卷（阅读 / 完形 / 六选四 / 补全对话 / 语法填空，能看清题干和手写痕迹）。有标准答案就一起发，没有它也会自己解，不会停下来等答案。
-3. 说"批改这套"。想讲给孩子听，再补一句"出个视频"。
+1. Install this Skill into your AI assistant (Doubao and similar), or use an environment where it's already installed.
+2. Photograph a finished English paper (reading / cloze / six-choose-four / dialogue completion / grammar fill-in — clear enough to read the questions and the handwriting). Attach an answer key if you have one; if not, it solves the paper itself and flags "self-solved, unverified" rather than waiting.
+3. Say "grade this." To explain it to the kid, add "make a video."
 
-## 适合谁
+## Who it's for
 
-- **家有初中生的家长**：想自己盯孩子做题习惯，又不想为"老师讲一遍"掏几万补习费。
-- **英语老师、家教**：给一批学生用同一把尺子批，口径统一、不手软。
+- **Parents of middle-schoolers**: want to watch the kid's habits themselves, without paying tens of thousands for "the teacher explains it once."
+- **English teachers and tutors**: grade a whole class with one ruler — consistent calibration, no softness.
 
-## 边界
+## Limits
 
-- 覆盖阅读、完形、六选四/七选五、补全对话、语法填空五类。作文、听力、口语不在范围内。
-- 照片模糊或缺页，它会让你补拍，不会瞎猜。
-- 判分口径跟着年级和教材走（默认初一 · 牛津 / 星级训练）。换教材换年级先说一声。
-- 不代写作业，不做考试原题预测。它的产出是"诊断 + 处方"，不是答案代做。
-- 卷子里是孩子的错题结论，别把 `progress/` 目录提交到公开仓库。
+- Covers reading, cloze, six-/seven-choose, dialogue completion, grammar fill-in — five types. Writing, listening, and speaking are out of scope.
+- Blurry photos or missing pages: it asks you to re-shoot, never guesses.
+- Scoring calibration follows grade and textbook system (default: Grade 7 · Oxford / Star-Level Reading Training). Tell it first if you switch textbook or grade.
+- No ghostwriting homework, no exam-question prediction. The output is diagnosis + prescription, not answers done for you.
+- The folder holds your kid's error conclusions — keep `progress/` out of public repos.
 
-## 文件结构
+## File structure
 
 ```
 english-reading-cloze-reviewer/
-├── SKILL.md                      # 主文档：工作流、口径、痕迹审计、病根分流
+├── SKILL.md                      # Main doc: workflow, calibration, trace audit, cause split
 ├── references/
-│   ├── methods.md                # 阅读五步法 / 完形三步法 / 六选四衔接法 / 痕迹三档
-│   ├── grading.md                # 严格核分细则与高频漏扣点
-│   ├── report-template.md        # 诊断报告模板 + 动作出现率 + 证伪禁令 + 示例
-│   ├── fill-in-blanks.md         # 补全对话倒推法 / 语法填空三步锁形式
-│   ├── progress.md               # progress 台账：三张表字段与结算规则
-│   ├── prescription.md           # 病根分流（方法/知识）→ 选题 → 练习 → 验证
-│   ├── naked-test.md             # 裸考抽检：触发条件、四档判定、记录口径
-│   └── video-production.md       # 全流程示范片：环境指纹、跨平台 TTS、版式、踩坑
+│   ├── methods.md                # Reading 5-step / cloze 3-step / six-choose linking / trace tiers
+│   ├── grading.md                # Strict scoring rules and common missed deductions
+│   ├── report-template.md        # Report template + action-discovery rate + falsification rule + example
+│   ├── fill-in-blanks.md         # Dialogue-completion reverse method / grammar three-lock form
+│   ├── progress.md               # progress ledger: three tables and settlement rules
+│   ├── prescription.md           # Cause split (method/knowledge) → topic → drill → verification
+│   ├── naked-test.md             # Cold test: triggers, four-way verdict, recording rules
+│   └── video-production.md       # Full-flow demo: environment, cross-platform TTS, layout, pitfalls
 ├── scripts/
-│   ├── tally.py                  # 由逐题表算得分 / 正确率 / 痕迹 / 动作出现率
-│   ├── persist.py                # 一键写入并结算 log / actions / vocab 三张表
-│   └── make-video.py             # 场景 JSON → Lesson.tsx + 配音文案 + 时间轴
+│   ├── tally.py                  # Score / accuracy / traces / action-discovery rate from item table
+│   ├── persist.py                # One-command write and settle of log / actions / vocab
+│   └── make-video.py             # Scene JSON → Lesson.tsx + voiceover script + timeline
 └── assets/
-    ├── trace-checklist.md        # 给孩子的一页痕迹自检卡
-    ├── kid-sheet.md              # 孩子版一页纸：改一件事 + 三个动作
-    └── remotion-starter/         # 分屏讲解视频模板（Remotion 4）
+    ├── trace-checklist.md        # One-page trace self-check card for the kid
+    ├── kid-sheet.md              # Kid's one-pager: fix one thing + three actions
+    └── remotion-starter/         # Split-screen lesson video template (Remotion 4)
 ```
 
-## 更新日志
+## Changelog
 
 **1.5.0**
 
-- 新增裸考抽检（`references/naked-test.md`）：每 2–3 套不定时抽一道同类新题，四档判定（内化 / 靠语感 / 知识不够 / 依赖痕迹）。
-- 处方加病根分流（`references/prescription.md`）：方法性病根出示范片，知识性病根出规则清单 + 专项练，两套验证口径分开。
-- 新增动作出现率 KPI：示范动作出现题数占比与正确率并列呈现，不拿正确率顶替方法内化。
-- 证伪条件强制：报告里每个结论必须挂"若下套 __ 仍 __，本条作废"。
-- 新增 `scripts/persist.py` 一键落盘、`scripts/make-video.py` 出片骨架自动生成。
+- Added cold test (`references/naked-test.md`): every 2–3 papers, one unannounced fresh question of the same type, four-way verdict (internalized / by feel / knowledge gap / trace-dependent).
+- Prescription gains cause split (`references/prescription.md`): method causes get a demo video, knowledge causes get a rule sheet + focused drill, with separate verification metrics.
+- Added action-discovery rate KPI: share of questions showing the taught action, presented alongside — not replacing — accuracy.
+- Mandatory falsification: every conclusion must carry "if next paper still __, this is void."
+- Added `scripts/persist.py` one-command ledger write and `scripts/make-video.py` video-skeleton generation.
 
 **1.4.0**
 
-- 新增自动处方：病根映射到示范片选题、做卷前微练、下套验证口径。
-- 视频从"只讲扣分点"改为"全流程示范"，诊断出病根即出片。
-- 新增裸考抽检（`methods.md` 第 7 节），拆穿"方法依赖"式假进步。
+- Added auto-prescription: root cause maps to demo-video topic, pre-paper micro-drill, and next-paper verification metric.
+- Video shifted from "explain the lost points" to "full-flow demo," triggered as soon as a root cause is diagnosed.
+- Added cold test in `methods.md` §7, exposing "method-dependent" fake progress.
 
 **1.3.0**
 
-- 痕迹审计从两档改三档（有效 / 形式化 / 跳步）；新增 `progress/` 进度台账与 A1/A2/A3 动作结算。
-- 相关性按 Part 切分；`tally.py` 支持 `--part` / `--strict` / `--log`。
+- Trace audit moved from two tiers to three (valid / formal / skipped); added `progress/` ledger and A1/A2/A3 action settlement.
+- Correlation split by Part; `tally.py` gained `--part` / `--strict` / `--log`.
 
-**1.2.0** — 覆盖补全对话与语法填空。
+**1.2.0** — Covers dialogue completion and grammar fill-in.
 
-**1.1.1** — 首次发布：五类题型的判分口径与五维报告。
+**1.1.1** — First release: five question types, scoring calibration, five-dimension report.
 
-## 许可
+## License
 
-MIT License，Copyright (c) 2026 djshell。可自由使用、修改、分发，保留本声明即可。
+MIT License, Copyright (c) 2026 djshell. Free to use, modify, and distribute; keep this notice.
 
-示例题与模板文案均为原创，未收录任何教材原文。
+Sample questions and template copy are original; no textbook passages are included.
 
-> 仓库内附 `LICENSE` 全文。打包上架技能市场时，因部分平台不接受无扩展名文件，ZIP 内不含 LICENSE，以 `SKILL.md` 的 `license: MIT` 与本段声明为准。
+> The repo ships the full `LICENSE`. When packaging for a skill marketplace, some platforms reject extensionless files, so the ZIP omits `LICENSE`; the `license: MIT` in `SKILL.md` and this section stand as the declaration.
